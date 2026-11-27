@@ -1,0 +1,32 @@
+<section class="section">
+  <div class="container">
+    <h2>Our people</h2>
+    <p class="notice small">Names, qualifications, admissions and languages below came from the previous website and must be verified before launch (LPC Code para 15). Non-attorney staff must be identified as such. {{CONFIRM}}</p>
+    <div class="filters">
+      <div class="field"><label for="fRole">Role</label><select class="control" id="fRole" data-filter="role"><option value="all">All roles</option><option value="director">Director / principal</option><option value="associate">Associate</option><option value="candidate">Candidate attorney</option></select></div>
+      <div class="field"><label for="fPractice">Practice area</label><select class="control" id="fPractice" data-filter="practice"><option value="all">All practice areas</option><option value="litigation">Litigation</option><option value="family">Family law</option><option value="labour">Labour and CCMA</option><option value="estates">Wills and estates</option><option value="commercial">Commercial</option></select></div>
+      <div class="field"><label for="fLang">Language</label><select class="control" id="fLang" data-filter="lang"><option value="all">All languages</option><option value="english">English</option><option value="isizulu">isiZulu</option><option value="sesotho">Sesotho</option><option value="afrikaans">Afrikaans</option></select></div>
+    </div>
+    <p id="peopleCount" role="status" aria-live="polite" class="muted"></p>
+    <div class="grid" id="peopleGrid">
+      <div class="col-4" data-person data-role="director" data-practice="litigation estates commercial" data-lang="english isizulu sesotho">
+        <article class="card person"><picture class="avatar-photo">
+          <source type="image/webp" srcset="assets/img/b-headshoulders-4x5-studio-240.webp 240w, assets/img/b-headshoulders-4x5-studio-480.webp 480w" sizes="240px">
+          <img src="assets/img/b-headshoulders-4x5-studio-240.jpg" srcset="assets/img/b-headshoulders-4x5-studio-240.jpg 240w, assets/img/b-headshoulders-4x5-studio-480.jpg 480w" sizes="240px" width="240" height="300" alt="Principal attorney of Phakula M Attorneys (name to be confirmed)" loading="lazy" decoding="async">
+        </picture><h3>Mr M. Phakula {{CONFIRM}}</h3><p class="role">Principal attorney</p>
+        <ul class="meta-list"><li>LLB (Wits) {{CONFIRM}}</li><li>Admitted attorney of the High Court {{CONFIRM}}</li><li>Litigation, deceased estates, commercial</li><li>English, isiZulu, Sesotho</li></ul>
+        <div class="card-footer"><a class="btn btn-outline" href="mailto:info@phakulamattorneys.co.za">Email</a><button type="button" class="btn btn-outline" data-vcard="M. Phakula" data-role="Principal attorney">Download vCard</button></div></article>
+      </div>
+      <div class="col-4" data-person data-role="associate" data-practice="family" data-lang="english afrikaans">
+        <article class="card person"><div class="avatar" aria-hidden="true">SN</div><h3>Ms S. Nkomo {{CONFIRM}}</h3><p class="role">Associate attorney</p>
+        <ul class="meta-list"><li>LLB (UJ) {{CONFIRM}}</li><li>Admitted attorney {{CONFIRM}}</li><li>Family law, maintenance, parenting plans</li><li>English, Afrikaans</li></ul>
+        <div class="card-footer"><a class="btn btn-outline" href="mailto:info@phakulamattorneys.co.za">Email</a><button type="button" class="btn btn-outline" data-vcard="S. Nkomo" data-role="Associate attorney">Download vCard</button></div></article>
+      </div>
+      <div class="col-4" data-person data-role="candidate" data-practice="labour litigation" data-lang="english isizulu">
+        <article class="card person"><div class="avatar" aria-hidden="true">TM</div><h3>Mr T. Mabena {{CONFIRM}}</h3><p class="role">Candidate attorney (not an admitted attorney)</p>
+        <ul class="meta-list"><li>LLB (UP) {{CONFIRM}}</li><li>Serving practical vocational training</li><li>Supports labour and litigation matters</li><li>English, isiZulu</li></ul>
+        <div class="card-footer"><a class="btn btn-outline" href="mailto:info@phakulamattorneys.co.za">Email</a></div></article>
+      </div>
+    </div>
+  </div>
+</section>

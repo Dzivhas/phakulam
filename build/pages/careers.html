@@ -1,0 +1,30 @@
+<section class="section">
+  <div class="container grid">
+    <div class="col-5">
+      <h2>Opportunities</h2>
+      <p>We take on candidate attorneys for practical vocational training under the Legal Practice Act, and occasionally recruit admitted attorneys and support staff. {{CONFIRM}}</p>
+      <h3>Application steps</h3>
+      <ol><li>Apply using the form or by email</li><li>Screening of your CV and academic record</li><li>Interview</li><li>Registration of the practical vocational training contract with the LPC (candidate attorneys)</li></ol>
+      <p class="small">Please email your CV and academic record to <a href="mailto:info@phakulamattorneys.co.za">info@phakulamattorneys.co.za</a>. Do not send ID numbers or other sensitive information through this form.</p>
+    </div>
+    <div class="col-7">
+      <form class="form" id="careerForm" data-demo-form data-subject="Job application">
+        <p class="demo-flag">Demo form: opens your email app so you can attach your CV</p>
+        <div class="field"><fieldset><legend>I am applying as *</legend>
+          <div class="pathway">
+            <div><input type="radio" id="pCandidate" name="pathway" value="Candidate attorney" checked><label for="pCandidate"><strong>Candidate attorney</strong><br><span class="small">Practical vocational training</span></label></div>
+            <div><input type="radio" id="pExperienced" name="pathway" value="Experienced attorney or support staff"><label for="pExperienced"><strong>Experienced attorney or support staff</strong><br><span class="small">Admitted attorneys, secretaries, bookkeepers</span></label></div>
+          </div>
+        </fieldset></div>
+        <div class="field"><label for="jName">Full name *</label><input class="control" type="text" id="jName" name="name" autocomplete="name" required aria-describedby="jName-error"><p class="error-msg" id="jName-error"></p></div>
+        <div class="field"><label for="jEmail">Email address *</label><input class="control" type="email" id="jEmail" name="email" autocomplete="email" required aria-describedby="jEmail-error"><p class="error-msg" id="jEmail-error"></p></div>
+        <div class="field"><label for="jQual">Highest qualification *</label><input class="control" type="text" id="jQual" name="qualification" required aria-describedby="jQual-error"><p class="error-msg" id="jQual-error"></p></div>
+        <div class="field"><label for="jNotes">Short motivation</label><textarea class="control" id="jNotes" name="motivation"></textarea></div>
+        <div class="check"><input type="checkbox" id="jConsent" name="popia_consent" required aria-describedby="jConsent-error"><label for="jConsent">I agree that Phakula M Attorneys may use my details and CV to consider my application and keep them for up to 12 months {{CONFIRM}}, as set out in the <a href="privacy-policy.html">privacy policy</a>. *</label></div>
+        <p class="error-msg" id="jConsent-error"></p>
+        <button type="submit" class="btn btn-primary">Prepare application</button>
+        <div class="status" role="status" aria-live="polite"></div>
+      </form>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,39 @@
+<section class="section">
+  <div class="container grid">
+    <div class="col-5">
+      <div class="contact-person">
+        <picture>
+          <source type="image/webp" srcset="assets/img/a-headshoulders-1x1-studio-96.webp 1x, assets/img/a-headshoulders-1x1-studio-192.webp 2x">
+          <img src="assets/img/a-headshoulders-1x1-studio-96.jpg" srcset="assets/img/a-headshoulders-1x1-studio-192.jpg 2x" width="96" height="96" alt="Principal attorney of Phakula M Attorneys (name to be confirmed)" loading="lazy" decoding="async">
+        </picture>
+        <p><strong>Principal attorney {{CONFIRM}}</strong><br><span class="small muted">Consultations at our Roodepoort office</span></p>
+      </div>
+      <h2>Roodepoort office</h2>
+      <ul class="meta-list contact-list">
+        <li class="check">{{icon:pin}}<span>415 City Centre Building, Luttig Street, Roodepoort, Gauteng, 1724<br><a href="https://www.google.com/maps/search/?api=1&amp;query=415+City+Centre+Building+Luttig+Street+Roodepoort" class="map-link" target="_blank" rel="noopener noreferrer">Open in Google Maps (new tab)</a></span></li>
+        <li class="check">{{icon:phone}}<a href="tel:+27813637247">081 363 7247</a></li>
+        <li class="check">{{icon:mail}}<a href="mailto:info@phakulamattorneys.co.za">info@phakulamattorneys.co.za</a></li>
+        <li class="check">{{icon:clock}}<span>Monday to Friday, 08:30&ndash;16:30</span></li>
+      </ul>
+      <h3>WhatsApp</h3>
+      <p>You can <a href="https://wa.me/27813637247" target="_blank" rel="noopener noreferrer">chat to us on WhatsApp</a> to arrange an appointment. Please do not send confidential details or documents by WhatsApp until we have agreed a mandate.</p>
+      <p class="notice small"><strong>Banking fraud warning:</strong> we will never change our banking details by email. Phone us to confirm before paying.</p>
+    </div>
+    <div class="col-7">
+      <h2 id="book">Book a consultation</h2>
+      <form class="form" id="contactForm" data-demo-form data-subject="Consultation request">
+        <p class="demo-flag">Demo form: checks your details and opens your email app. Nothing is sent from the website yet.</p>
+        <div class="field"><label for="cName">Full name *</label><input class="control" type="text" id="cName" name="name" autocomplete="name" required aria-describedby="cName-error"><p class="error-msg" id="cName-error"></p></div>
+        <div class="field"><label for="cPhone">Phone number *</label><input class="control" type="tel" id="cPhone" name="phone" autocomplete="tel" inputmode="tel" required aria-describedby="cPhone-error"><p class="error-msg" id="cPhone-error"></p></div>
+        <div class="field"><label for="cEmail">Email address *</label><input class="control" type="email" id="cEmail" name="email" autocomplete="email" required aria-describedby="cEmail-error"><p class="error-msg" id="cEmail-error"></p></div>
+        <div class="field"><label for="cType">Type of matter *</label><select class="control" id="cType" name="matter" required aria-describedby="cType-error"><option value="">Choose one</option><option>Family law</option><option>Wills and estates</option><option>Litigation or eviction</option><option>Labour or CCMA</option><option>Commercial</option><option>Other</option></select><p class="error-msg" id="cType-error"></p></div>
+        <div class="field"><label for="cPref">Preferred consultation</label><select class="control" id="cPref" name="preference"><option>At the Roodepoort office</option><option>Video call</option><option>Phone call</option></select></div>
+        <div class="field"><label for="cMessage">Brief description *</label><textarea class="control" id="cMessage" name="message" required aria-describedby="cMessage-hint cMessage-error"></textarea><p class="hint" id="cMessage-hint">A short summary is enough. Please do not include ID numbers, medical details or other sensitive information.</p><p class="error-msg" id="cMessage-error"></p></div>
+        <div class="check"><input type="checkbox" id="cConsent" name="popia_consent" required aria-describedby="cConsent-error"><label for="cConsent">I agree that Phakula M Attorneys may use the information above to respond to my enquiry, as set out in the <a href="privacy-policy.html">privacy policy</a>. *</label></div>
+        <p class="error-msg" id="cConsent-error"></p>
+        <button type="submit" class="btn btn-primary">Request consultation</button>
+        <div class="status" role="status" aria-live="polite"></div>
+      </form>
+    </div>
+  </div>
+</section>
