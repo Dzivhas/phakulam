@@ -8,6 +8,14 @@
 | Interest calculator rejects dates outside 1900–2100 and warns when the period is longer than 30 years | Launch readiness report §3.3 |
 | `max` attributes added to the calculator inputs; 5 new unit tests (22 in total) | Launch readiness report §3.2, §3.3 |
 
+## 30 Nov 2026 – firm photos
+
+| Change | Why |
+|---|---|
+| Founder and managing director's photo (background cleaned) on About, Our people and Contact; interim `a-*`/`b-*` photos removed | Owner supplied the official profile photo |
+| Lady Justice photo replaces the column illustration in the home hero | Owner supplied law-themed photos |
+| Faint photo backgrounds behind navy overlays: library (home hero), law reports (page banners), scales (right half of footer); off in high-contrast, forced-colours and print | Owner asked for subtle, transparent section backgrounds |
+
 
 Report keys: **CR** = code_review.md, **JS** = js_functionality.md, **VL** = visuals_layout.md, **BM** = law_firm_benchmark.md §6 (MUST/SHOULD numbers), **IMG** = imagery_report.md / photography.md.
 

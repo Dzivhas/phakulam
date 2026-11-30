@@ -28,11 +28,16 @@ The contact, careers and newsletter forms validate input, require the POPIA cons
 - Input limits (`MAX_AMOUNT`, `MIN_YEAR`, `MAX_YEAR`, `LONG_PERIOD_DAYS` in `assets/calc.js`): amounts above R10 billion and dates outside 1900 to 2100 are rejected with a plain message, and the interest result warns when the period is longer than 30 years. Without these, absurd inputs printed in scientific notation (for example R1e+300) or ran to year 9999.
 
 ## Photos
-The user's edited photos are used only as follows (see `/workspace/law/reports/photography.md`):
-- About page: `b-threequarter-4x5-studio` (450 and 720 px, WebP + JPG, at most 450 px wide, `object-position: 50% 18%`).
-- Our people (principal card): `b-headshoulders-4x5-studio` (240/480 px, tightened crop to hide cut-out edges). Contact: `a-headshoulders-4x5-studio` cropped 1:1, 96 px avatar (1x/2x). About uses `b-threequarter-4x5-studio`. `assets/img/placeholders/` holds AI-generated fictional people for mock-ups only (see its README) and must never be shown as staff.
-- The home hero stays place-based (an SVG classical-columns placeholder). The 16:9 crop is deliberately **not** used.
-- All JPGs are ≤ 80 KB. Alt text doesn't name the person until the name is confirmed. Images from `reports/imagery/` (other firms' images) are **not** used anywhere.
+Supplied by the firm on 30 Nov 2026. Originals are not stored in the repo; only web-sized copies.
+- **Founder and managing director** (`assets/img/founder-*`): used everywhere the founder appears. The supplied file had a fake "transparent" checkerboard baked into the JPEG, so the background was replaced with a soft warm-grey studio gradient. Sizes: `founder-4x5-450/720` (About page), `founder-headshoulders-4x5-240/480` (Our people card), `founder-1x1-96/192` (Contact avatar). WebP + JPG each. Alt text doesn't name the person until the name is confirmed.
+- **Home hero photo** (`assets/img/justice-*`): Lady Justice statue with a gavel. 4:5 for phones and desktop, 16:9 for tablets.
+- **Section backgrounds** (`assets/img/backgrounds/`), shown behind a navy overlay through `::before` rules in `assets/style.css` ("Photo backgrounds"):
+  - `library-960/1920`: law library, home hero (about 15% visible).
+  - `books-800/1600`: law-report spines, lightly blurred so the lettering isn't legible, on every inner page banner.
+  - `scales-700/1400`: scales of justice, right half of the footer, fading into navy (full width but fainter on phones).
+  - The overlays keep text contrast at the same level as plain navy. The backgrounds switch off in high-contrast mode, Windows forced colours and print.
+- `assets/img/placeholders/` holds AI-generated fictional people for mock-ups only (see its README) and must never be shown as staff. Delete it before launch.
+- The earlier interim photos (`a-*` and `b-*`, from a car park and car interior) were removed.
 
 ### Swapping in new photos
 1. Export each image at the listed widths in both WebP and JPG (JPG ≤ 80 KB): portrait 4:5 (240/480 for cards, 450/720 for profiles), avatar 1:1 (96/192), hero 16:9 desktop + 4:5 mobile (640/1280/1920) once the professional shoot is done.
