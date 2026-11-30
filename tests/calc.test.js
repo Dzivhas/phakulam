@@ -61,4 +61,23 @@ t('format: 2 decimals, SA style', function () {
   assert.strictEqual(C.formatZAR(104075), 'R\u00a0104\u00a0075,00');
   assert.strictEqual(C.formatZAR(7582.192), 'R\u00a07\u00a0582,19');
 });
+t('limits: estate over R10 billion rejected', function () {
+  assert.throws(function () { C.executorFee(1e30, 0, false); }, RangeError);
+  assert.throws(function () { C.executorFee(1000, 1e11, false); }, RangeError);
+});
+t('limits: estate of exactly R10 billion allowed', function () {
+  assert.strictEqual(C.executorFee(10000000000, 0, false).fee, 350000000);
+});
+t('limits: capital or prior interest over R10 billion rejected', function () {
+  assert.throws(function () { C.interest(1e300, 10.25, 10); }, RangeError);
+  assert.throws(function () { C.interest(1000, 10.25, 10, 2e10); }, RangeError);
+});
+t('limits: dates outside 1900-2100 rejected', function () {
+  assert.throws(function () { C.daysBetween('2026-03-01', '9999-12-31'); }, RangeError);
+  assert.throws(function () { C.daysBetween('1899-12-31', '2026-03-01'); }, RangeError);
+  assert.strictEqual(C.daysBetween('2100-12-30', '2100-12-31'), 1);
+});
+t('limits: long-period warning threshold is about 30 years', function () {
+  assert.strictEqual(C.LONG_PERIOD_DAYS, 10950);
+});
 console.log('All ' + n + ' calculator tests passed');

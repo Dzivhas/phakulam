@@ -488,6 +488,12 @@
           note.textContent = 'One rate (' + r.rate + '% a year) has been applied to the whole period. ' +
             'If the prescribed rate changed during this period, calculate each period at its own Gazette rate.';
           var nodes = [dl, note];
+          if (days > C.LONG_PERIOD_DAYS) {
+            var lw = document.createElement('p');
+            lw.className = 'small';
+            lw.textContent = 'Note: this period is longer than 30 years. Please check the dates you entered.';
+            nodes.push(lw);
+          }
           if (from.value < C.PRESCRIBED_RATE.from) {
             var w = document.createElement('p');
             w.className = 'small';

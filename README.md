@@ -25,6 +25,7 @@ The contact, careers and newsletter forms validate input, require the POPIA cons
 ## Calculators
 - Prescribed interest: default 10.25% a year from 1 March 2026 (GN 3887 of 2026, GG 54520). When a new Gazette notice is published, update `PRESCRIBED_RATE` in `assets/calc.js` and the text in `build/pages/calculator.html`. The in duplum cap is applied. It uses a single rate for the whole period and warns when the start date is earlier than the rate date.
 - Executor's fee: reg 8(1) of GN R473 of 1972. 3.5% of gross assets plus 6% of income, a minimum of R350, a maximum tariff, and VAT only when the VAT-vendor box is ticked.
+- Input limits (`MAX_AMOUNT`, `MIN_YEAR`, `MAX_YEAR`, `LONG_PERIOD_DAYS` in `assets/calc.js`): amounts above R10 billion and dates outside 1900 to 2100 are rejected with a plain message, and the interest result warns when the period is longer than 30 years. Without these, absurd inputs printed in scientific notation (for example R1e+300) or ran to year 9999.
 
 ## Photos
 Supplied by the firm on 30 Nov 2026. Originals are not stored in the repo; only web-sized copies.

@@ -20,6 +20,19 @@
   var EXECUTOR_MINIMUM = 350;
   var VAT_RATE = 0.15;
 
+  /* Sanity limits. Inputs above these are almost certainly typing errors and would
+     otherwise print in scientific notation (e.g. R1e+300). */
+  var MAX_AMOUNT = 10000000000; // R10 billion
+  var MIN_YEAR = 1900;
+  var MAX_YEAR = 2100;
+  var LONG_PERIOD_DAYS = 30 * 365; // the page warns when a period is longer than about 30 years
+
+  function checkAmount(n, label) {
+    if (n > MAX_AMOUNT) {
+      throw new RangeError(label + ' must be R10 billion or less. Please check the amount.');
+    }
+  }
+
   function round2(n) {
     return Math.round((n + Number.EPSILON) * 100) / 100;
   }
@@ -44,6 +57,8 @@
     if (!isFinite(i) || i < 0) {
       throw new RangeError('Income collected must be zero or more.');
     }
+    checkAmount(a, 'Gross asset value');
+    checkAmount(i, 'Income collected');
     var assetFee = a * EXECUTOR_ASSET_RATE;
     var incomeFee = i * EXECUTOR_INCOME_RATE;
     var fee = assetFee + incomeFee;
@@ -72,6 +87,11 @@
     if (isNaN(f) || isNaN(t)) {
       throw new RangeError('Enter valid dates.');
     }
+    var fy = Number(fromISO.slice(0, 4));
+    var ty = Number(toISO.slice(0, 4));
+    if (fy < MIN_YEAR || fy > MAX_YEAR || ty < MIN_YEAR || ty > MAX_YEAR) {
+      throw new RangeError('Dates must be between ' + MIN_YEAR + ' and ' + MAX_YEAR + '.');
+    }
     if (t < f) {
       throw new RangeError('The end date must be on or after the start date.');
     }
@@ -97,6 +117,8 @@
     if (!isFinite(prior) || prior < 0) {
       throw new RangeError('Interest already accrued must be zero or more.');
     }
+    checkAmount(p, 'Capital');
+    checkAmount(prior, 'Interest already accrued');
     var raw = p * (r / 100) * (d / 365);
     var room = Math.max(0, p - prior);
     var capped = Math.min(raw, room);
@@ -120,6 +142,8 @@
   return {
     PRESCRIBED_RATE: PRESCRIBED_RATE,
     EXECUTOR_MINIMUM: EXECUTOR_MINIMUM,
+    MAX_AMOUNT: MAX_AMOUNT,
+    LONG_PERIOD_DAYS: LONG_PERIOD_DAYS,
     executorFee: executorFee,
     daysBetween: daysBetween,
     interest: interest,
