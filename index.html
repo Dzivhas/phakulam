@@ -68,14 +68,12 @@
       </div>
     </div>
     <div class="col-5">
-      <div class="media hero-media"><svg viewBox="0 0 800 1000" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Placeholder illustration of classical columns. Replace with a photograph of the office or court.">
-<defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#16395C"/><stop offset="1" stop-color="#0F2A44"/></linearGradient></defs>
-<rect width="800" height="1000" fill="url(#g)"/>
-<path d="M120 300 400 140 680 300z" fill="none" stroke="#D4B266" stroke-width="6"/>
-<rect x="110" y="300" width="580" height="24" fill="#D4B266" opacity=".85"/>
-<g fill="#FAF8F3" opacity=".14"><rect x="150" y="340" width="70" height="500"/><rect x="290" y="340" width="70" height="500"/><rect x="440" y="340" width="70" height="500"/><rect x="580" y="340" width="70" height="500"/></g>
-<rect x="90" y="850" width="620" height="22" fill="#D4B266" opacity=".85"/><rect x="60" y="880" width="680" height="22" fill="#D4B266" opacity=".55"/>
-</svg></div>
+      <div class="media hero-media"><picture>
+        <source media="(768px <= width < 1024px)" type="image/webp" srcset="assets/img/justice-16x9-768.webp 768w, assets/img/justice-16x9-1280.webp 1280w" sizes="calc(100vw - 40px)">
+        <source media="(768px <= width < 1024px)" srcset="assets/img/justice-16x9-768.jpg 768w, assets/img/justice-16x9-1280.jpg 1280w" sizes="calc(100vw - 40px)">
+        <source type="image/webp" srcset="assets/img/justice-4x5-480.webp 480w, assets/img/justice-4x5-800.webp 800w" sizes="(width >= 1024px) 460px, calc(100vw - 40px)">
+        <img src="assets/img/justice-4x5-480.jpg" srcset="assets/img/justice-4x5-480.jpg 480w, assets/img/justice-4x5-800.jpg 800w" sizes="(width >= 1024px) 460px, calc(100vw - 40px)" width="480" height="600" alt="Bronze statue of Lady Justice holding scales and a sword, beside a judge's gavel" fetchpriority="high" decoding="async">
+      </picture></div>
     </div>
   </div>
 </section>
