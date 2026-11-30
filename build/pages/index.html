@@ -10,7 +10,12 @@
       </div>
     </div>
     <div class="col-5">
-      <div class="media hero-media">{{HERO_SVG}}</div>
+      <div class="media hero-media"><picture>
+        <source media="(768px <= width < 1024px)" type="image/webp" srcset="assets/img/justice-16x9-768.webp 768w, assets/img/justice-16x9-1280.webp 1280w" sizes="calc(100vw - 40px)">
+        <source media="(768px <= width < 1024px)" srcset="assets/img/justice-16x9-768.jpg 768w, assets/img/justice-16x9-1280.jpg 1280w" sizes="calc(100vw - 40px)">
+        <source type="image/webp" srcset="assets/img/justice-4x5-480.webp 480w, assets/img/justice-4x5-800.webp 800w" sizes="(width >= 1024px) 460px, calc(100vw - 40px)">
+        <img src="assets/img/justice-4x5-480.jpg" srcset="assets/img/justice-4x5-480.jpg 480w, assets/img/justice-4x5-800.jpg 800w" sizes="(width >= 1024px) 460px, calc(100vw - 40px)" width="480" height="600" alt="Bronze statue of Lady Justice holding scales and a sword, beside a judge's gavel" fetchpriority="high" decoding="async">
+      </picture></div>
     </div>
   </div>
 </section>
