@@ -73,8 +73,8 @@
           <h2 class="h3">Executor&rsquo;s fee estimate</h2>
           <p class="small">Under regulation 8(1) of the Administration of Estates Regulations (GN R473 of 1972), where the will does not fix remuneration, the executor&rsquo;s fee is assessed at up to <strong>3.5% of the gross value of the assets</strong> plus <strong>6% of income</strong> accrued and collected after death, with a <strong>minimum of R350</strong>. It is a maximum tariff, subject to taxation by the Master, and may be lower by agreement. VAT is added only if the executor is a VAT vendor.</p>
           <form id="estateForm" novalidate>
-            <div class="field"><label for="eAssets">Gross value of assets (R) *</label><input class="control" type="number" id="eAssets" name="assets" min="0" step="0.01" inputmode="decimal" required></div>
-            <div class="field"><label for="eIncome">Income collected after death (R)</label><input class="control" type="number" id="eIncome" name="income" min="0" step="0.01" inputmode="decimal" value="0"></div>
+            <div class="field"><label for="eAssets">Gross value of assets (R) *</label><input class="control" type="number" id="eAssets" max="10000000000" name="assets" min="0" step="0.01" inputmode="decimal" required></div>
+            <div class="field"><label for="eIncome">Income collected after death (R)</label><input class="control" type="number" id="eIncome" max="10000000000" name="income" min="0" step="0.01" inputmode="decimal" value="0"></div>
             <div class="check"><input type="checkbox" id="eVat" name="vat"><label for="eVat">The executor is a VAT vendor (add 15% VAT)</label></div>
             <button type="submit" class="btn btn-primary">Calculate</button>
             <div class="result" id="estateResult" role="status" aria-live="polite"><p class="small muted">Enter the values and select Calculate.</p></div>
@@ -87,11 +87,11 @@
           <p class="small">The prescribed rate under the Prescribed Rate of Interest Act 55 of 1975 is <strong>10.25% a year from 1 March 2026</strong> (GN 3887 of 2026, GG 54520). It applies only where no other rate has been agreed or set by law. Simple interest is calculated on a 365-day year. Under the <em>in duplum</em> rule, arrear interest stops running once it equals the outstanding capital.</p>
           <p class="notice small"><strong>Rates change.</strong> The prescribed rate is adjusted when the repo rate changes, so it can differ from one period to another. This calculator applies one rate to the whole period. If your period spans a rate change, calculate each period separately at the rate published in the Government Gazette for that period, and add the results.</p>
           <form id="interestForm" novalidate>
-            <div class="field"><label for="iPrincipal">Capital owed (R) *</label><input class="control" type="number" id="iPrincipal" name="principal" min="0" step="0.01" inputmode="decimal" required></div>
+            <div class="field"><label for="iPrincipal">Capital owed (R) *</label><input class="control" type="number" id="iPrincipal" max="10000000000" name="principal" min="0" step="0.01" inputmode="decimal" required></div>
             <div class="field"><label for="iRate">Interest rate (% a year) *</label><input class="control" type="number" id="iRate" name="rate" min="0" max="100" step="0.01" value="10.25" required><p class="hint">Default: prescribed rate from 1 March 2026. Change it if a different rate applies.</p></div>
-            <div class="field"><label for="iFrom">Interest runs from *</label><input class="control" type="date" id="iFrom" name="from" min="1900-01-01" value="2026-03-01" required><p class="hint">Usually the due date, or the date of demand or summons for unliquidated claims.</p></div>
-            <div class="field"><label for="iTo">Calculate up to *</label><input class="control" type="date" id="iTo" name="to" min="1900-01-01" required></div>
-            <div class="field"><label for="iPrior">Arrear interest already accrued (R)</label><input class="control" type="number" id="iPrior" name="prior" min="0" step="0.01" value="0"><p class="hint">Counts towards the in duplum cap.</p></div>
+            <div class="field"><label for="iFrom">Interest runs from *</label><input class="control" type="date" id="iFrom" name="from" min="1900-01-01" max="2100-12-31" value="2026-03-01" required><p class="hint">Usually the due date, or the date of demand or summons for unliquidated claims.</p></div>
+            <div class="field"><label for="iTo">Calculate up to *</label><input class="control" type="date" id="iTo" name="to" min="1900-01-01" max="2100-12-31" required></div>
+            <div class="field"><label for="iPrior">Arrear interest already accrued (R)</label><input class="control" type="number" id="iPrior" max="10000000000" name="prior" min="0" step="0.01" value="0"><p class="hint">Counts towards the in duplum cap.</p></div>
             <button type="submit" class="btn btn-primary">Calculate</button>
             <div class="result" id="interestResult" role="status" aria-live="polite"><p class="small muted">Enter the values and select Calculate.</p></div>
           </form>

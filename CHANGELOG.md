@@ -1,5 +1,14 @@
 # CHANGELOG – Phakula M Attorneys redesign (16 Oct 2026)
 
+## 30 Nov 2026 – calculator input limits
+
+| Change | Findings addressed |
+|---|---|
+| Calculators reject amounts above R10 billion (assets, income, capital, prior interest) instead of printing scientific notation | Launch readiness report §3.2 |
+| Interest calculator rejects dates outside 1900–2100 and warns when the period is longer than 30 years | Launch readiness report §3.3 |
+| `max` attributes added to the calculator inputs; 5 new unit tests (22 in total) | Launch readiness report §3.2, §3.3 |
+
+
 Report keys: **CR** = code_review.md, **JS** = js_functionality.md, **VL** = visuals_layout.md, **BM** = law_firm_benchmark.md §6 (MUST/SHOULD numbers), **IMG** = imagery_report.md / photography.md.
 
 | Change | Findings addressed |
